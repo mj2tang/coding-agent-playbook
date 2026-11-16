@@ -1,6 +1,7 @@
 {
   "OpenAI developers blog": [
     "https://developers.openai.com/api/docs/guides/deployment-checklist/",
+    "https://developers.openai.com/api/docs/guides/latency-optimization",
     "https://developers.openai.com/commerce/",
     "https://developers.openai.com/cookbook/articles/gpt-oss/fine-tune-transfomers/",
     "https://developers.openai.com/cookbook/articles/gpt-oss/run-locally-lmstudio/",
@@ -137,6 +138,7 @@
     "https://github.com/mlflow/mlflow/releases/tag/model-catalog%2Flatest",
     "https://github.com/mlflow/mlflow/releases/tag/ts%2Ftypesafe%2Fv0.4.0",
     "https://github.com/mlflow/mlflow/releases/tag/ts%2Fv0.4.0",
+    "https://github.com/mlflow/mlflow/releases/tag/ts%2Fv0.5.0",
     "https://github.com/mlflow/mlflow/releases/tag/v2.11.5",
     "https://github.com/mlflow/mlflow/releases/tag/v3.15.2",
     "https://github.com/mlflow/mlflow/releases/tag/v3.16.0",
