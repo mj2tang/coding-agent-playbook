@@ -2,6 +2,7 @@
   "OpenAI developers blog": [
     "https://developers.openai.com/api/docs/guides/deployment-checklist/",
     "https://developers.openai.com/api/docs/guides/latency-optimization",
+    "https://developers.openai.com/api/docs/guides/promptfoo-codex",
     "https://developers.openai.com/commerce/",
     "https://developers.openai.com/cookbook/articles/gpt-oss/fine-tune-transfomers/",
     "https://developers.openai.com/cookbook/articles/gpt-oss/run-locally-lmstudio/",
